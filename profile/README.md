@@ -73,6 +73,15 @@ This repository serves as the central technical distribution and documentation h
 * [Telegram Operational Infrastructure](https://ag.tavardt.com/super-intelligence/telegram/): Secure internal team notification conduits and real-time operational alerting bots.
 * [Instagram DM Conversational Workflows](https://ag.tavardt.com/super-intelligence/instagram-dm/): Automated prospect intake, qualifying logic, and direct appointment scheduling.
 
+### Corporate WordPress Engineering & Security
+* [Corporate WordPress Engineering Hub](https://ag.tavardt.com/wordpress/): Complete production architecture, security-first deployment, and high-availability tuning for WordPress platforms.
+* [WordPress Security Hardening & Edge WAF](https://ag.tavardt.com/wordpress/security-hardening-waf/): Origin IP masking, XML-RPC termination, OWASP Core Rule Set tuning, and zero-trust wp-admin protection.
+* [Custom WordPress Development & Gutenberg](https://ag.tavardt.com/wordpress/custom-development/): Clean PHP 8.3+ architecture and native Gutenberg blocks without heavy page builders for 95+ Core Web Vitals.
+* [WordPress Monthly Maintenance & 24/7 Support](https://ag.tavardt.com/wordpress/monthly-maintenance-support/): Isolated staging updates prior to production, daily encrypted off-site backups, and SLA-backed monitoring.
+* [WordPress Cloud & Dedicated VPS Migration](https://ag.tavardt.com/wordpress/cloud-vps-migration/): Zero-downtime migration to tuned NVMe Cloud VPS instances with Redis object caching and full DNS/email continuity.
+* [WordPress Speed Optimization & LiteSpeed](https://ag.tavardt.com/wordpress/speed-optimization-litespeed/): OpenLiteSpeed/LiteSpeed Cache + ESI configuration, QUIC/HTTP3, database cleanup, and sub-200ms TTFB.
+* [WordPress Hacked Site Recovery & Malware Removal](https://ag.tavardt.com/wordpress/hacked-site-recovery/): Immediate forensic isolation, SHA-256 core/plugin verification, backdoor eradication, and Google Search Console blacklist removal.
+
 ---
 
 ## 3. Proprietary Technical Diagnostic Tooling
