@@ -1,16 +1,16 @@
-<p align="center">
+﻿<p align="center">
   <a href="https://ag.tavardt.com/">
     <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
   </a>
 </p>
 
-# TAVARDT USA | Engineering, Cybersecurity & Digital Growth Architecture
+# Engineering, Cybersecurity & Digital Growth Architecture
 
 TAVARDT is a digital engineering consultancy, cyber defense practice, and growth architecture firm delivering mission-critical web applications, proactive threat mitigation, and data-driven client acquisition systems.
 
 This repository serves as the central technical distribution and documentation hub for the United States operational territory, aligned with enterprise security and regulatory frameworks (NIST Cybersecurity Framework, SOC 2 Type II baseline principles, HIPAA technical standards, and CCPA/CPRA privacy compliance).
 
----
+***
 
 ## 1. Primary Portals
 
@@ -18,7 +18,7 @@ This repository serves as the central technical distribution and documentation h
 * [TAVARDT Diagnostic & Verification Suite](https://tools.tavardt.com/)
 * [Technical Inquiries & Client Governance](https://ag.tavardt.com/contact/)
 
----
+***
 
 ## 2. Technical & Strategic Services
 
@@ -36,6 +36,15 @@ This repository serves as the central technical distribution and documentation h
 * [PHP Server Vulnerability Hardening](https://ag.tavardt.com/cybersecurity/php-vulnerability-fix-server/): Legacy codebase remediation, SQL injection resolution, and hardened FPM configurations.
 * [eMudhra & Digital Certificate Protection](https://ag.tavardt.com/cybersecurity/emudhra-certificate-compromise/): Cryptographic key lifecycle audit, compromised token revocation, and certificate authority realignment.
 
+### Cloudflare Edge Architecture & Zero Trust
+* [Cloudflare Edge Engineering Hub](https://ag.tavardt.com/cloudflare/): Complete edge security, global latency reduction, and web application firewall governance.
+* [Zero-Downtime DNS & WAF Migration](https://ag.tavardt.com/cloudflare/dns-waf-migration/): Seamless BIND-parity nameserver transition, TLS 1.3 Full (Strict), custom OWASP WAF rules, and DNSSEC.
+* [Edge Cache & Tiered Cache Optimization](https://ag.tavardt.com/cloudflare/edge-cache-optimization/): Tiered Cache topology for >85% cache-hit ratio, R2 Cache Reserve, and sub-150ms TTFB.
+* [Zero Trust Access & Cloudflare Tunnels](https://ag.tavardt.com/cloudflare/zero-trust-access/): Replacing legacy VPNs with Cloudflare Access, encrypted cloudflared tunnels, SSO/MFA, and device posture checks.
+* [Cloudflare Workers & Edge Computing](https://ag.tavardt.com/cloudflare/workers-engineering/): Zero cold-start V8 Isolate microservices, dynamic Geo/ASN routing, Workers KV, D1, and Durable Objects.
+* [Server-Side GTM on Cloudflare Workers](https://ag.tavardt.com/cloudflare/server-side-gtm/): 100% first-party tagging under apex subdomain, HTTPOnly cookies immune to ad-blockers, and Meta CAPI / Google Ads S2S.
+* [WordPress & LiteSpeed DDoS Shield](https://ag.tavardt.com/cloudflare/wordpress-litespeed-ddos/): Origin IP masking, XML-RPC perimeter blocking, wp-login brute-force defense, and L7 HTTP Flood mitigation.
+
 ### Web Engineering & Cloud Architecture
 * [Bespoke Web Development](https://ag.tavardt.com/web-design/web-development/): Zero-bloat, statically-rendered, and edge-computed web applications engineered for sub-second execution.
 * [Responsive Engineering & Mobile Performance](https://ag.tavardt.com/web-design/responsive-design/): Touch-optimized, fluid viewport interfaces built strictly to eliminate visual displacement and mobile latency.
@@ -43,6 +52,15 @@ This repository serves as the central technical distribution and documentation h
 * [Enterprise UX & UI Architecture](https://ag.tavardt.com/web-design/ux-ui-design/): Conversion-centered ergonomic flows, accessible color contrasts (WCAG 2.1 AA), and micro-interaction engineering.
 * [Content Strategy & Semantic Structuring](https://ag.tavardt.com/web-design/content-strategy/): Deep domain taxonomy, structured technical narratives, and schema-compliant content architectures.
 * [Continuous Maintenance & Edge Support](https://ag.tavardt.com/web-design/maintenance-support/): SLA-backed uptime monitoring, security patching, dependency upgrades, and performance telemetry.
+
+### Corporate WordPress Engineering & Security
+* [Corporate WordPress Engineering Hub](https://ag.tavardt.com/wordpress/): Complete production architecture, security-first deployment, and high-availability tuning for WordPress platforms.
+* [WordPress Security Hardening & Edge WAF](https://ag.tavardt.com/wordpress/security-hardening-waf/): Origin IP masking, XML-RPC termination, OWASP Core Rule Set tuning, and zero-trust wp-admin protection.
+* [Custom WordPress Development & Gutenberg](https://ag.tavardt.com/wordpress/custom-development/): Clean PHP 8.3+ architecture and native Gutenberg blocks without heavy page builders for 95+ Core Web Vitals.
+* [WordPress Monthly Maintenance & 24/7 Support](https://ag.tavardt.com/wordpress/monthly-maintenance-support/): Isolated staging updates prior to production, daily encrypted off-site backups, and SLA-backed monitoring.
+* [WordPress Cloud & Dedicated VPS Migration](https://ag.tavardt.com/wordpress/cloud-vps-migration/): Zero-downtime migration to tuned NVMe Cloud VPS instances with Redis object caching and full DNS/email continuity.
+* [WordPress Speed Optimization & LiteSpeed](https://ag.tavardt.com/wordpress/speed-optimization-litespeed/): OpenLiteSpeed/LiteSpeed Cache + ESI configuration, QUIC/HTTP3, database cleanup, and sub-200ms TTFB.
+* [WordPress Hacked Site Recovery & Malware Removal](https://ag.tavardt.com/wordpress/hacked-site-recovery/): Immediate forensic isolation, SHA-256 core/plugin verification, backdoor eradication, and Google Search Console blacklist removal.
 
 ### Paid Media & Acquisition Architecture
 * [Paid Media Audit & Consulting](https://ag.tavardt.com/paid-media/audit-consulting/): Forensics audit of ad spend waste, bid mechanics, conversion leakage, and attribution models.
@@ -73,16 +91,12 @@ This repository serves as the central technical distribution and documentation h
 * [Telegram Operational Infrastructure](https://ag.tavardt.com/super-intelligence/telegram/): Secure internal team notification conduits and real-time operational alerting bots.
 * [Instagram DM Conversational Workflows](https://ag.tavardt.com/super-intelligence/instagram-dm/): Automated prospect intake, qualifying logic, and direct appointment scheduling.
 
-### Corporate WordPress Engineering & Security
-* [Corporate WordPress Engineering Hub](https://ag.tavardt.com/wordpress/): Complete production architecture, security-first deployment, and high-availability tuning for WordPress platforms.
-* [WordPress Security Hardening & Edge WAF](https://ag.tavardt.com/wordpress/security-hardening-waf/): Origin IP masking, XML-RPC termination, OWASP Core Rule Set tuning, and zero-trust wp-admin protection.
-* [Custom WordPress Development & Gutenberg](https://ag.tavardt.com/wordpress/custom-development/): Clean PHP 8.3+ architecture and native Gutenberg blocks without heavy page builders for 95+ Core Web Vitals.
-* [WordPress Monthly Maintenance & 24/7 Support](https://ag.tavardt.com/wordpress/monthly-maintenance-support/): Isolated staging updates prior to production, daily encrypted off-site backups, and SLA-backed monitoring.
-* [WordPress Cloud & Dedicated VPS Migration](https://ag.tavardt.com/wordpress/cloud-vps-migration/): Zero-downtime migration to tuned NVMe Cloud VPS instances with Redis object caching and full DNS/email continuity.
-* [WordPress Speed Optimization & LiteSpeed](https://ag.tavardt.com/wordpress/speed-optimization-litespeed/): OpenLiteSpeed/LiteSpeed Cache + ESI configuration, QUIC/HTTP3, database cleanup, and sub-200ms TTFB.
-* [WordPress Hacked Site Recovery & Malware Removal](https://ag.tavardt.com/wordpress/hacked-site-recovery/): Immediate forensic isolation, SHA-256 core/plugin verification, backdoor eradication, and Google Search Console blacklist removal.
+<<<<<<< HEAD
+***
+=======
 
 ---
+>>>>>>> d89eab5 (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Proprietary Technical Diagnostic Tooling
 
@@ -110,7 +124,7 @@ The TAVARDT Diagnostic Suite is publicly accessible for technical validation, vu
 * [Broken Link & 404 Scanner](https://tools.tavardt.com/broken-link-checker/): Scans internal and outbound links for dead endpoints and DNS resolution failures.
 * [Paid Media ROI & Blended CAC Calculator](https://tools.tavardt.com/paid-media-roi-calculator/): Computes customer acquisition cost, return on ad spend (ROAS), and customer lifetime value (LTV).
 
----
+***
 
 ## 4. Technical Governance & Operational Standards
 
@@ -120,7 +134,7 @@ All technical assets and deployments managed within the TAVARDT USA perimeter co
 * Strict Security Posture: Enforcement of TLS 1.3, strict Content Security Policy (CSP Level 3), HSTS Preload, and automated DNSSEC verification.
 * Regulatory Adherence: Architecture follows NIST CSF guidelines, SOC 2 Type II baseline principles, and statutory state-level privacy requirements (CCPA/CPRA).
 
----
+***
 
 ## 5. Contact & Institutional Inquiries
 
@@ -128,3 +142,7 @@ All technical assets and deployments managed within the TAVARDT USA perimeter co
 * Technical Tools: [https://tools.tavardt.com/](https://tools.tavardt.com/)
 * Official Electronic Mail: [contact@tavardt.com](mailto:contact@tavardt.com)
 * Direct Client Intake: [Direct Technical Consultation with Sofia (WhatsApp)](https://wa.me/5584987721775?text=Hello%20Sofia,%20I%20am%20contacting%20you%20via%20the%20TAVARDT%20USA%20GitHub%20organization%20regarding%20a%20technical%20inquiry.)
+
+***
+
+© 2026 TAVARDT. All rights reserved.
