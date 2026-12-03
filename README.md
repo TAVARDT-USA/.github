@@ -91,12 +91,7 @@ This repository serves as the central technical distribution and documentation h
 * [Telegram Operational Infrastructure](https://ag.tavardt.com/super-intelligence/telegram/): Secure internal team notification conduits and real-time operational alerting bots.
 * [Instagram DM Conversational Workflows](https://ag.tavardt.com/super-intelligence/instagram-dm/): Automated prospect intake, qualifying logic, and direct appointment scheduling.
 
-<<<<<<< HEAD
 ***
-=======
-
----
->>>>>>> d89eab5 (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Proprietary Technical Diagnostic Tooling
 
